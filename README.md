@@ -14,6 +14,6 @@ python tests_ask_data.py           # bonus: tests for the 'ask the data' guardra
 streamlit run dashboard/app.py   # M5 dashboard (tabs include forecast and ask-the-data chat)
 # optional AI mode for the chat: set ANTHROPIC_API_KEY (env var or Streamlit secret)
 ```
-The raw `orders.csv` (37 MB) is not included: download the dataset from the brief and put `orders.csv` in `data/raw/` before running `src/clean.py`. The cleaned file is included, so the dashboard runs as is. Deliverables: `report/report.pdf`, `report/memo.pdf` (CFO memo), `report/study_guide.pdf`, `outputs/`.
+The raw `orders.csv` (37 MB) is not included: download the dataset from the brief and put `orders.csv` in `data/raw/` before running `src/clean.py`. The cleaned file is included, so the dashboard runs as is. Deliverables: `report/zippto_night_owl_report_with_memo.pdf` (CFO memo first, then the report), `outputs/`.
 
 Headline: night CM per order -Rs 21.5 vs day +Rs 97.2; free delivery lift +14.9% but fades to 0 by week 16 at -Rs 25 per order.
