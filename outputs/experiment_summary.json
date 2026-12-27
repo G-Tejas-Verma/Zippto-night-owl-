@@ -1,0 +1,23 @@
+{
+ "SRM_p": 0.33887923920748797,
+ "n_free": 21098,
+ "n_ctrl": 20902,
+ "city_balance_p": 0.4924894781041237,
+ "tenure_ttest_p": 0.008847049709197698,
+ "pre_orders_mean_free": 3.40757417764717,
+ "pre_orders_mean_ctrl": 3.4141230504257964,
+ "pre_orders_p": 0.8256813902954211,
+ "adj_effect_orders_per_user": 0.09651368133215354,
+ "adj_effect_ci": [
+  0.06689232672754823,
+  0.12613503593675884
+ ],
+ "weekly_lift_slope_pp_per_week": -4.257947976814221,
+ "weekly_lift_slope_p": 0.0021533145059901963,
+ "day_orders_per_user_free": 3.4539292823964356,
+ "day_orders_per_user_ctrl": 3.421299397186872,
+ "day_spillover_lift_pct": 0.9537278507806946,
+ "day_spillover_p": 0.2751700305902763,
+ "fee_waived_per_free_night_order": 25.0,
+ "ate_margin_per_user_with_store_cost_note": "store cost is fixed and identical across arms; it drops out of the difference"
+}

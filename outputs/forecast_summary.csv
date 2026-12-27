@@ -1,0 +1,4 @@
+scenario,nights,p10,p50,p90,per_store_night,last_28_actual_nights,margin_before_store,store_cost_28n,night_profit_28n
+A_as_run,28,13922.0,14528.0,15293.0,32.0,14280,707673.0,1030400,-322727.0
+B_paid_fee_all,28,13629.0,14152.0,14685.0,32.0,14280,877218.0,1030400,-153182.0
+C_as_run_lift_fades,28,13656.0,14220.0,14937.0,32.0,14280,705630.0,1030400,-324770.0

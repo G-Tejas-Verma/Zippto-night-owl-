@@ -1,0 +1,5 @@
+model,MAPE_daily_pct,bias_total_pct
+GLM trend+dow (all users),4.458110241853862,-3.3389547167622435
+naive: last 7 nights mean,3.574980392678339,2.3786066150597973
+naive: training mean,5.086363875680395,4.330283837673021
+structured: control GLM x decaying free lift,3.5200426031420586,1.3902341649804972

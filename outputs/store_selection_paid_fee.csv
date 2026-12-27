@@ -1,0 +1,17 @@
+city,recapture_rho,stores_open,keep,profit_56_nights
+Bengaluru,0.0,4,"SBEN00,SBEN01,SBEN02,SBEN03",72585
+Bengaluru,0.25,1,SBEN01,131651
+Bengaluru,0.5,1,SBEN01,240762
+Bengaluru,0.75,1,SBEN01,349874
+Gurugram,0.0,0,,0
+Gurugram,0.25,1,SGUR02,1989
+Gurugram,0.5,1,SGUR02,55963
+Gurugram,0.75,1,SGUR02,109937
+Hyderabad,0.0,0,,0
+Hyderabad,0.25,1,SHYD00,6475
+Hyderabad,0.5,1,SHYD00,63357
+Hyderabad,0.75,1,SHYD00,120238
+Mumbai,0.0,1,SMUM02,981
+Mumbai,0.25,1,SMUM02,95066
+Mumbai,0.5,1,SMUM02,189150
+Mumbai,0.75,1,SMUM02,283235

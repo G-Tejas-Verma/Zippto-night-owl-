@@ -1,0 +1,8 @@
+issue,rows_affected,rows_before,rows_after,fix
+"Mixed timezones (legacy_pos stamped UTC with 'Z', app stamped IST)",102224,340249,340249,"Added 5h30m to UTC rows. 17,710 UTC rows would have flipped night/day if left unconverted"
+City spelling variants (9 spellings -> 4 cities),102359,340249,340249,"Mapped via lowercase dictionary (Bombay->Mumbai, BLR/Bangalore->Bengaluru, Gurgaon->Gurugram, Hyd->Hyderabad)"
+"Duplicate order rows (same order_id: logged by app AND legacy_pos, or exact copies)",3579,330121,326542,"Kept 1 row per order_id; all fields identical after tz/city fix. Raw byte-identical rows: 2,155"
+Duplicate refund rows (same -R id),123,10128,10005,Kept 1 row per refund id
+"Test orders (is_test=True, customer C_TEST_QA, GMV Rs1)",900,326542,325642,Dropped
+Cancelled orders (status CANCELLED),8661,325642,316981,Dropped - analysis is on delivered orders
+Refund rows as negative GMV rows linked by order_id-R,10005,10005,10005,"Collapsed to refund_amt per base order; 0 orphans dropped. Refund stamped +6h, so night/day is taken from ORIGINAL order"
